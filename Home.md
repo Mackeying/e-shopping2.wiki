@@ -21,4 +21,4 @@ This is our agile project, our group is (no.35)
 # Meeting reports
 
 # Gantt chart
-[Gantt chart](https://easyupload.io/?__cf_chl_jschl_tk__=pmd_Cnd2IOhpsm.91KOGL9vqqEp9WucHM85T5vLulkly7b4-1635233141-0-gqNtZGzNAlCjcnBszQvl)
+[Gantt chart](https://github.com/Mackeying/e-shopping2/commit/1ead709d2b1dd4047c319d93b917d5c0ed185a59)
